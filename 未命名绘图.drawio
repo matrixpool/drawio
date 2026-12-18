@@ -1,0 +1,124 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="V7cPO5AMOPwSXBhsM34a">
+    <mxGraphModel dx="2351" dy="1239" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--6" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="STEP 1&amp;nbsp;&lt;div&gt;provisional TLS 实现网络准入控制器对IoT设备的认证&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="324" x="120" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;SK_prod&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CERT_prod&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_prod&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="120" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="IoT device" vertex="1">
+          <mxGeometry height="30" width="80" x="140" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;SK_park&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CERT_park&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_prod&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_park&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="560" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="网络准入控制器" vertex="1">
+          <mxGeometry height="30" width="120" x="559" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--13" edge="1" parent="1" source="vFVHQaU7L2QKYPvGwZ0--9" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="vFVHQaU7L2QKYPvGwZ0--11" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="459" y="280" as="sourcePoint" />
+            <mxPoint x="559" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="provisional mTLS认证" vertex="1">
+          <mxGeometry height="30" width="155" x="325" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="1、IoT设备在握手过程中暂时不对网络准入控制器的CERT_park进行验根操作，但但仍验证 &lt;code&gt;CERT_park&lt;/code&gt; 的握手签名（确认对方持有私钥），仅暂挂起 CA 验链&lt;div&gt;2、网络准入控制器使用厂商的CA_prod对IoT设备的证书进行验根操作，实现网络准入控制器对IoT设备的单向认证&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="265" x="267" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--24" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="STEP 2&amp;nbsp;&lt;div&gt;mTLS 实现IoT终端对网络准入控制器的认证，并建立双向认证的TLS通道&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="431" x="119" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;SK_prod&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CERT_prod&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_prod&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;SK_dev&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CSR_dev&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="119" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="IoT device" vertex="1">
+          <mxGeometry height="30" width="80" x="139" y="421" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;SK_park&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CERT_park&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_prod&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_park&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;voucher&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="559" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="网络准入控制器" vertex="1">
+          <mxGeometry height="30" width="120" x="558" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--29" edge="1" parent="1" source="vFVHQaU7L2QKYPvGwZ0--25" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="vFVHQaU7L2QKYPvGwZ0--27" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="458" y="500" as="sourcePoint" />
+            <mxPoint x="558" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="基于STEP 1建立安全通道保护STEP 2的数据" vertex="1">
+          <mxGeometry height="30" width="265" x="265" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="1、voucher数据包括IoT厂商设置的voucher数据有效期、序列号范围、CA_park和IoT厂商根私钥签名的信息&lt;div&gt;2、网络准入控制器下发voucher数据给IoT设备，IoT设备使用之前预置的CA_prod对voucher进行验签，如果不通过则断开TLS连接。通过则对比序列号、提取CA_park并本地持久化存储；&lt;/div&gt;&lt;div&gt;3、使用CA_park对STEP 1得到的CERT_park进行验证，失败则断开连接；&lt;/div&gt;&lt;div&gt;4、IoT设备提交CSR_dev给网络准入控制器，&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;网络准入控制器转发给CA系统签发并下发给IoT设备&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="207" width="265" x="265" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--33" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="STEP 3&lt;div&gt;IoT终端与安全接入网关建立双向认证的TLS通道&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="431" x="117.5" y="578" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;SK_prod&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CERT_prod&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_prod&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;SK_dev&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CERT_dev&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_park&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="120" x="117.5" y="621" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="IoT device" vertex="1">
+          <mxGeometry height="30" width="80" x="137.5" y="723" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;SK_park&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CERT_park&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_park&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="120" x="557.5" y="621" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="安全接入网关" vertex="1">
+          <mxGeometry height="30" width="120" x="556.5" y="726" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--38" edge="1" parent="1" source="vFVHQaU7L2QKYPvGwZ0--34" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="vFVHQaU7L2QKYPvGwZ0--36" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="456.5" y="821" as="sourcePoint" />
+            <mxPoint x="556.5" y="721" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="mTLS" vertex="1">
+          <mxGeometry height="30" width="265" x="263.5" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--41" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=13;fontColor=#1B1F24;" value="STEP 4&lt;div&gt;IoT终端与应用服务安全通信&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="431" x="116" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;SK_prod&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CERT_prod&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_prod&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;SK_dev&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CERT_dev&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_park&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="120" x="116" y="803" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="IoT device" vertex="1">
+          <mxGeometry height="30" width="80" x="136" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--55" edge="1" parent="1" source="vFVHQaU7L2QKYPvGwZ0--44" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;startArrow=classic;startFill=1;" target="vFVHQaU7L2QKYPvGwZ0--50" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--56" edge="1" parent="1" source="vFVHQaU7L2QKYPvGwZ0--44" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;startArrow=classic;startFill=1;" target="vFVHQaU7L2QKYPvGwZ0--49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;SK_park&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CERT_park&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Google Sans Text, sans-serif&quot;&gt;CA_park&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="120" x="417" y="803" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="安全接入网关" vertex="1">
+          <mxGeometry height="30" width="120" x="416" y="908" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--46" edge="1" parent="1" source="vFVHQaU7L2QKYPvGwZ0--42" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" target="vFVHQaU7L2QKYPvGwZ0--44" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="97" y="854" as="sourcePoint" />
+            <mxPoint x="416" y="903" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="mTLS" vertex="1">
+          <mxGeometry height="30" width="88" x="281" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="应用服务器" vertex="1">
+          <mxGeometry height="40" width="120" x="600" y="803" as="geometry" />
+        </mxCell>
+        <mxCell id="vFVHQaU7L2QKYPvGwZ0--50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="可信运维平台" vertex="1">
+          <mxGeometry height="40" width="120" x="600" y="864" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
